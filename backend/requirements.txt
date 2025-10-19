@@ -1,0 +1,12 @@
+Flask==2.3.3
+Flask-CORS==4.0.0
+yfinance==0.2.65
+pandas==2.3.2
+numpy>=2.3.3  
+scipy>=1.12.0 
+requests==2.31.0
+python-dateutil==2.8.2
+requests[socks] 
+lxml 
+beautifulsoup4 
+html5lib
